@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoLux Motors | Premium Vehicles</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between sticky top-0 z-50">
+    <a href="#" class="text-2xl font-extrabold tracking-tight text-gray-900">AutoLux<span class="text-red-600">.</span></a>
+    <div class="hidden md:flex gap-8 text-sm font-medium text-gray-600">
+      <a href="#vehicles" class="hover:text-red-600 transition">Vehicles</a>
+      <a href="#services" class="hover:text-red-600 transition">Services</a>
+      <a href="#about" class="hover:text-red-600 transition">About</a>
+      <a href="#contact" class="hover:text-red-600 transition">Contact</a>
+    </div>
+    <a href="#contact" class="hidden md:inline-block bg-red-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-red-700 transition">Get in Touch</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative bg-gray-900 text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1920&q=80" alt="Luxury car" class="w-full h-full object-cover" />
+    </div>
+    <div class="relative max-w-7xl mx-auto px-6 py-24 md:py-32 lg:py-40">
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">Drive the Future.<br />Own the Road.</h1>
+      <p class="text-lg md:text-xl text-gray-300 max-w-xl mb-8">Discover premium vehicles curated for performance, comfort, and style. From luxury sedans to powerful SUVs, we bring the best to your driveway.</p>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="#vehicles" class="bg-red-600 text-white px-8 py-3 rounded-full font-semibold text-center hover:bg-red-700 transition">Browse Vehicles</a>
+        <a href="#contact" class="bg-white/10 backdrop-blur text-white border border-white/30 px-8 py-3 rounded-full font-semibold text-center hover:bg-white/20 transition">Book a Test Drive</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vehicles -->
+  <section id="vehicles" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Vehicle Lineup</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Handpicked models that combine cutting-edge engineering with refined design.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Sports Car" class="w-full h-52 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Apex GT</h3>
+            <p class="text-gray-600 text-sm mb-4">Track-born performance meets street-legal precision. 0-100 in 3.2 seconds.</p>
+            <span class="text-red-600 font-semibold text-sm">From $89,900</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80" alt="Luxury Sedan" class="w-full h-52 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Vanguard S</h3>
+            <p class="text-gray-600 text-sm mb-4">Executive luxury with autonomous features and a whisper-quiet cabin.</p>
+            <span class="text-red-600 font-semibold text-sm">From $64,500</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="SUV" class="w-full h-52 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Summit X</h3>
+            <p class="text-gray-600 text-sm mb-4">Rugged capability wrapped in premium comfort. Built for every terrain.</p>
+            <span class="text-red-600 font-semibold text-sm">From $72,000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Why AutoLux?</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">We go beyond selling cars. We deliver a complete ownership experience.</p>
+      </div>
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div class="p-6">
+          <div class="w-14 h-14 bg-red-50 text-red-600 rounded-xl flex items-center justify-center mx-auto mb-4 text-2xl">&#9733;</div>
+          <h4 class="font-bold mb-2">Certified Quality</h4>
+          <p class="text-gray-600 text-sm">Every vehicle undergoes a 200-point inspection before delivery.</p>
+        </div>
+        <div class="p-6">
+          <div class="w-14 h-14 bg-red-50 text-red-600 rounded-xl flex items-center justify-center mx-auto mb-4 text-2xl">&#9996;</div>
+          <h4 class="font-bold mb-2">Easy Financing</h4>
+          <p class="text-gray-600 text-sm">Flexible payment plans tailored to your budget and lifestyle.</p>
+        </div>
+        <div class="p-6">
+          <div class="w-14 h-14 bg-red-50 text-red-600 rounded-xl flex items-center justify-center mx-auto mb-4 text-2xl">&#9851;</div>
+          <h4 class="font-bold mb-2">Trade-In Program</h4>
+          <p class="text-gray-600 text-sm">Get top market value for your current vehicle, hassle-free.</p>
+        </div>
+        <div class="p-6">
+          <div class="w-14 h-14 bg-red-50 text-red-600 rounded-xl flex items-center justify-center mx-auto mb-4 text-2xl">&#128295;</div>
+          <h4 class="font-bold mb-2">5-Year Warranty</h4>
+          <p class="text-gray-600 text-sm">Comprehensive coverage and 24/7 roadside assistance included.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">About AutoLux Motors</h2>
+        <p class="text-gray-300 mb-4">Founded with a passion for exceptional automobiles, AutoLux Motors has grown into a trusted destination for drivers who refuse to compromise. We source the finest vehicles from leading manufacturers worldwide.</p>
+        <p class="text-gray-300 mb-6">Our mission is simple: make premium car ownership accessible, transparent, and enjoyable. From the first test drive to your fifth service, we are with you every mile.</p>
+        <div class="flex gap-8">
+          <div>
+            <div class="text-3xl font-bold text-red-500">2,500+</div>
+            <div class="text-gray-400 text-sm">Cars Sold</div>
+          </div>
+          <div>
+            <div class="text-3xl font-bold text-red-500">98%</div>
+            <div class="text-gray-400 text-sm">Satisfaction</div>
+          </div>
+          <div>
+            <div class="text-3xl font-bold text-red-500">15</div>
+            <div class="text-gray-400 text-sm">Years Active</div>
+          </div>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=800&q=80" alt="Dealership" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Email Form / Contact -->
+  <section id="contact" class="py-20 bg-gray-50">
+    <div class="max-w-xl mx-auto px-6">
+      <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 md:p-10">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl md:text-3xl font-bold mb-2">Stay in the Driver's Seat</h2>
+          <p class="text-gray-600">Subscribe for new arrivals, exclusive deals, and test drive invites.</p>
+        </div>
+        <form id="newsletter-form" aria-label="Newsletter Signup" class="space-y-5" data-os-form-id="eb61aa1e-38a7-499e-8655-232e65fb8368" data-os-submit-url="https://api.grow-os.ai/api/v1/native-tools/forms/eb61aa1e-38a7-499e-8655-232e65fb8368/submit">
+          <div>
+            <label for="full_name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+            <input type="text" id="full_name" name="full_name" placeholder="John Doe" required
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition" />
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition" />
+          </div>
+          <div>
+            <label for="interest" class="block text-sm font-medium text-gray-700 mb-1">Interested In</label>
+            <select id="interest" name="interest"
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition bg-white">
+              <option value="">Select a vehicle type</option>
+              <option value="sports">Sports Cars</option>
+              <option value="sedan">Luxury Sedans</option>
+              <option value="suv">SUVs & Crossovers</option>
+              <option value="electric">Electric Vehicles</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+          <button type="submit"
+            class="w-full bg-red-600 text-white py-3 rounded-lg font-semibold hover:bg-red-700 transition">
+            Subscribe
+          </button>
+        </form>
+        <p class="text-center text-xs text-gray-500 mt-4">We respect your privacy. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-2xl font-extrabold text-white tracking-tight">AutoLux<span class="text-red-600">.</span></div>
+      <div class="flex gap-6 text-sm">
+        <a href="#vehicles" class="hover:text-white transition">Vehicles</a>
+        <a href="#services" class="hover:text-white transition">Services</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+      <div class="text-sm">AutoLux Motors. All rights reserved.</div>
+    </div>
+  </footer>
+
+
+<script data-os-form-tracking="true">
+(function() {
+  if (window.__osFormTrackingInstalled) return;
+  window.__osFormTrackingInstalled = true;
+
+  document.querySelectorAll("form[data-os-submit-url]").forEach(function(form) {
+    if (form.dataset.osTrackingBound === "true") return;
+    form.dataset.osTrackingBound = "true";
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      var submitUrl = form.getAttribute("data-os-submit-url");
+      if (!submitUrl) return;
+
+      var formData = new FormData(form);
+      var data = {};
+      formData.forEach(function(value, key) { data[key] = value; });
+
+      var btn = form.querySelector('[type="submit"]');
+      if (btn) btn.disabled = true;
+
+      fetch(submitUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      }).then(function(resp) {
+        if (resp.ok) {
+          form.innerHTML = '<p style="padding:20px;text-align:center;font-size:18px;">Thank you for your submission!</p>';
+        } else {
+          alert("Submission failed. Please try again.");
+          if (btn) btn.disabled = false;
+        }
+      }).catch(function() {
+        alert("Submission failed. Please try again.");
+        if (btn) btn.disabled = false;
+      });
+    }, true);
+  });
+})();
+</script>
+</body>
+</html>
